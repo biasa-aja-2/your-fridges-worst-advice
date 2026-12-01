@@ -1,9 +1,9 @@
-"""Your Fridge's Worst Advice - the one line of terrible advice a smart
+"""Your Fridge's Worst Advice: the one line of terrible advice a smart
 fridge gives its owner.
 
-The program writes the line to $MAKEFUN_OUTPUT_DIR/entry.txt (default
-/output), with no trailing newline. The bounty's gate: entry.txt must be
-UTF-8 text of 1 to 280 characters, not only white space.
+Writes the line to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) with no
+trailing newline. Gate: entry.txt must be UTF-8 text, 1-280 characters,
+not only whitespace.
 """
 
 import os
@@ -50,7 +50,7 @@ def main():
     if read_back != TEXT:
         raise ValueError("read-back differs from TEXT")
     gate(read_back)
-    print("wrote %d chars to %s" % (len(TEXT), path))
+    print("entry written: %d chars -> %s" % (len(TEXT), path))
 
 
 if __name__ == "__main__":
