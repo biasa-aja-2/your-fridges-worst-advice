@@ -6,6 +6,8 @@
 
 One line of terrible advice from a smart fridge to its owner: swap the cake and the peas around, so no burglar can ever find the dessert — and neither can you, which the fridge proudly calls security. Pure Python stdlib; it writes the line to `entry.txt`.
 
+Bounty: [Your Fridge's Worst Advice](https://make.fun/c/u-ronigrv-your-fridge-s-worst-advice-b9bd3a6d)
+
 > Put the cake in the freezer and the frozen peas in the fridge — a burglar will never find the dessert, and neither will you, which is called security.
 
 ## Why this line
